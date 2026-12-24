@@ -1,0 +1,27 @@
+{
+  "name": "backend-fsd",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/zaidshaikh6499/BACK_END_FSD#readme",
+  "bugs": {
+    "url": "https://github.com/zaidshaikh6499/BACK_END_FSD/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zaidshaikh6499/BACK_END_FSD.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "basic.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.11.0",
+    "mongodb": "^8.0.0"
+  }
+}
