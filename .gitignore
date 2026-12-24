@@ -1,0 +1,14 @@
+
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
