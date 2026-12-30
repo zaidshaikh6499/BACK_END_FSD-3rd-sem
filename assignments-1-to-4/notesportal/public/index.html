@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Notes Portal</title>
+</head>
+<body>
+  <h2>Notes Portal</h2>
+  <form id="noteForm">
+    <input type="text" id="title" placeholder="Title" required><br><br>
+    <input type="text" id="subject" placeholder="Subject (e.g. DSA)" value="DSA"><br><br>
+    <textarea id="content" placeholder="Write note..." required></textarea><br><br>
+    <button type="submit">Add Note</button>
+  </form>
+
+  <h3>Saved Notes</h3>
+  <ul id="notesList"></ul>
+
+  <script>
+    async function loadNotes() {
+      const res = await fetch('/api/notes');
+      const notes = await res.json();
+      const list = document.getElementById('notesList');
+      list.innerHTML = '';
+      notes.forEach(n => {
+        const li = document.createElement('li');
+        li.innerHTML = `<b>${n.title}</b> (${n.subject}): ${n.content} <button onclick="delNote('${n._id}')">Delete</button>`;
+        list.appendChild(li);
+      });
+    }
+
+    async function delNote(id) {
+      await fetch('/api/notes/' + id, { method: 'DELETE' });
+      loadNotes();
+    }
+
+    document.getElementById('noteForm').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      await fetch('/api/notes', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          title: document.getElementById('title').value,
+          subject: document.getElementById('subject').value,
+          content: document.getElementById('content').value
+        })
+      });
+      e.target.reset();
+      loadNotes();
+    });
+
+    loadNotes();
+  </script>
+</body>
+</html>
