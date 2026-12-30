@@ -33,3 +33,46 @@ BACK_END_FSD-3rd-sem/
 ├── .gitignore
 ├── package.json
 └── README.md
+
+---
+
+## Assignments Overview
+
+| Assignment | Folder | Description |
+| :--- | :--- | :--- |
+| **Assignment 1** | `assignments-1-to-4/studentapp` | Student Registration Form using Express, MongoDB & Mongoose |
+| **Assignment 2** | `assignments-1-to-4/restfullapi` | RESTful CRUD API for student records (`GET`, `POST`, `PUT`, `DELETE`) |
+| **Assignment 3** | `assignments-1-to-4/basicgraphql` | Basic GraphQL API with queries & GraphiQL interface |
+| **Assignment 4** | `assignments-1-to-4/notesportal` | FSD Notes Portal with search and PDF download |
+| **Assignment 5** | `A5-MERN-STACK-PROJECT` | **CareerConnect** – Full-stack MERN web application |
+
+---
+
+## Assignment 5 – CareerConnect (Live Links)
+* **Live Frontend (Vercel):** https://project-one-gold-jyxw67y4y.vercel.app
+* **Live Backend (Render):** https://project-careerconnect-1-z6yk.onrender.com
+* **Dedicated Project Repo (67+ commits):** https://github.com/zaidshaikh6499/project-careerconnect
+
+---
+
+## Lab Experiments Overview
+
+| Exp | File | Description |
+| :--- | :--- | :--- |
+| 1 | `experiments/exp1.cjs` | Backend Experiment 1 |
+| 2 | `experiments/exp2.cjs` | Backend Experiment 2 |
+| 3 | `experiments/exp3.cjs` | Backend Experiment 3 |
+| 4 | `experiments/exp4.cjs` | GraphQL server with GraphiQL (`http://localhost:3004`) |
+| 5 | `experiments/exp5.cjs` | Built-in `http` module CRUD routes |
+| 6 | `experiments/exp6.cjs` | Serving HTML pages via Express & `fs` |
+| 7 | `experiments/exp7.js` | MongoDB `studentDB` database & `students` collection setup |
+| 8 | `experiments/exp8.js` | MongoDB CRUD operations on `studentDB.students` (`mongosh`) |
+| 9 | `experiments/exp9.cjs` | Express + MongoDB REST API (`http://localhost:3007`) |
+
+---
+
+## How to Run Locally
+
+1. **Install dependencies:**
+   ```bash
+   npm install
