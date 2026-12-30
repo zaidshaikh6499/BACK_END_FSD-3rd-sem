@@ -76,5 +76,16 @@ BACK_END_FSD-3rd-sem/
 1. **Install dependencies:**
    ```bash
    npm install
-
-   
+   ```
+   2. **Run Node/Express experiments (e.g., Exp 9 with local MongoDB running):**
+   ```bash
+   node experiments/exp9.cjs
+   ```
+   3. **Run Exp 7 & Exp 8 in `mongosh`:**
+   Open `studentDB` and execute the queries in `experiments/exp7.js` and `experiments/exp8.js`.
+4. **Exp 9 API Endpoints (`http://localhost:3007`):**
+   * `GET /students` — Get all students
+   * `GET /students/:id` — Get a student by ID
+   * `POST /students` — Create a new student
+   * `PUT /students/:id` — Update a student by ID
+   * `DELETE /students/:id` — Delete a student by ID
